@@ -4,7 +4,7 @@
   "version": "1.0.0",
   "description": "Local Mermaid browser bundle with reviewed dependency versions",
   "dependencies": {
-    "dompurify": "3.4.17",
+    "dompurify": "3.5.1",
     "mermaid": "12.2.0"
   },
   "devDependencies": {
